@@ -1,0 +1,11 @@
+# 대용량 데이터셋 / 학습 산출물 (올리지 않음)
+LOL/
+LOL.zip
+*.zip
+ckpt/
+ckpt_v2/
+*.pth
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
